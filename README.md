@@ -33,26 +33,9 @@
 ---
 
 ## ⚙️ Tools & Platforms
+[![docker](https://skillicons.dev/icons?i=docker)]()
+[![vscode](https://skillicons.dev/icons?i=vscode)]()
 
-<p align="center">
-
-  <a href="https://github.com/">
-    <img src="https://skillicons.dev/icons?i=github" height="55"/>
-  </a>
-
-  <a href="https://code.visualstudio.com/">
-    <img src="https://skillicons.dev/icons?i=vscode" height="55"/>
-  </a>
-
-  <a href="https://git-scm.com/">
-    <img src="https://skillicons.dev/icons?i=git" height="55"/>
-  </a>
-
-  <a href="https://docker.com/">
-    <img src="https://skillicons.dev/icons?i=docker" height="55"/>
-  </a>
-
-</p>
 
 ---
 
