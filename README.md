@@ -22,6 +22,7 @@
 [![HTML](https://skillicons.dev/icons?i=html)](https://html.spec.whatwg.org/)
 [![CSS](https://skillicons.dev/icons?i=css)](https://www.w3.org/TR/css/#css)
 [![Go](https://skillicons.dev/icons?i=go)](https://go.dev/)
+[![React](https://skillicons.dev/icons?i=react)](https://react.dev/community)
 
 ---
 
